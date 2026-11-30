@@ -33,6 +33,7 @@ export default definePreset<Record<string, unknown>>(aura, {
     box-shadow: dt('form.field.shadow');
 }
 `,
+    // Every severity uses the shared focus ring. Rings tinted with the severity colour were 1.3:1 to 2.7:1.
     colorScheme: {
         light: {
             root: {
@@ -68,7 +69,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '#ffffff',
                     activeColor: '#ffffff',
                     focusRing: {
-                        color: 'color-mix(in srgb, {blue.600}, transparent 80%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -83,7 +84,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '#ffffff',
                     activeColor: '#ffffff',
                     focusRing: {
-                        color: 'color-mix(in srgb, {green.700}, transparent 80%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -98,7 +99,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '{amber.950}',
                     activeColor: '{amber.950}',
                     focusRing: {
-                        color: 'color-mix(in srgb, {amber.500}, transparent 70%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -113,7 +114,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '#ffffff',
                     activeColor: '#ffffff',
                     focusRing: {
-                        color: 'color-mix(in srgb, {purple.600}, transparent 80%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -128,7 +129,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '#ffffff',
                     activeColor: '#ffffff',
                     focusRing: {
-                        color: 'color-mix(in srgb, {red.600}, transparent 80%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -180,7 +181,8 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverBackground: '{red.50}',
                     activeBackground: '{red.100}',
                     borderColor: '{red.200}',
-                    color: '{red.600}'
+                    // {red.600} was 4.41:1 on the {red.50} hover background.
+                    color: '{red.700}'
                 },
                 contrast: {
                     hoverBackground: '{surface.100}',
@@ -229,7 +231,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                 danger: {
                     hoverBackground: '{red.50}',
                     activeBackground: '{red.100}',
-                    color: '{red.600}'
+                    color: '{red.700}'
                 },
                 contrast: {
                     hoverBackground: '{surface.100}',
@@ -277,13 +279,13 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '{blue.950}',
                     activeColor: '{blue.950}',
                     focusRing: {
-                        color: 'color-mix(in srgb, {blue.400}, transparent 60%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
                 success: {
                     focusRing: {
-                        color: 'color-mix(in srgb, {green.400}, transparent 60%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -298,13 +300,13 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '{amber.950}',
                     activeColor: '{amber.950}',
                     focusRing: {
-                        color: 'color-mix(in srgb, {amber.400}, transparent 60%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
                 help: {
                     focusRing: {
-                        color: 'color-mix(in srgb, {purple.400}, transparent 60%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },
@@ -320,7 +322,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverColor: '#ffffff',
                     activeColor: '#ffffff',
                     focusRing: {
-                        color: 'color-mix(in srgb, {red.400}, transparent 60%)',
+                        color: '{focus.ring.color}',
                         shadow: 'none'
                     }
                 },

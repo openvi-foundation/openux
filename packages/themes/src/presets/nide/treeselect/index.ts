@@ -1,10 +1,11 @@
 import { definePreset } from '@openuxkit/styled';
 import aura from '@openuxkit/themes/aura/treeselect';
+import { filledPlaceholder } from '../filled';
 import { overlayMotion } from '../motion';
 import type { TreeSelectDesignTokens } from '@openuxkit/themes/types/treeselect';
 
 export default definePreset<Record<string, unknown>>(aura, {
-    css: `${overlayMotion}
+    css: `${overlayMotion}${filledPlaceholder('.p-treeselect.p-variant-filled:not(.p-disabled) .p-treeselect-label.p-placeholder')}
 .p-treeselect-label {
     line-height: 1.25rem;
 }

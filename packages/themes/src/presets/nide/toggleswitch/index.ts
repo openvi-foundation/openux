@@ -37,8 +37,9 @@ export default definePreset<Record<string, unknown>>(aura, {
     colorScheme: {
         light: {
             root: {
-                background: '{surface.200}',
-                hoverBackground: '{surface.200}',
+                // 3.4:1 against both the white handle and a white page; {surface.200} was 1.26:1 (WCAG 1.4.11).
+                background: 'color-mix(in srgb, {surface.400}, {surface.500})',
+                hoverBackground: '{surface.500}',
                 disabledBackground: '{surface.100}',
                 checkedBackground: '{primary.color}',
                 checkedHoverBackground: '{primary.color}'

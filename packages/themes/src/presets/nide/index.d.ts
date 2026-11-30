@@ -14,7 +14,8 @@ export default _default;
 
 /**
  * Nide with a brand colour as primary, e.g. `nideBrand('indigo')`.
- * Light mode uses the 600 shade with white text, dark mode the 400 shade.
+ * Light mode uses white text on the 600 shade, or on 700 where white on 600 is below 4.5:1.
+ * Dark mode uses the 400 shade. Palettes that Nide does not ship always use 600 in light mode.
  *
  * @param color Name of a primitive palette, such as `'indigo'` or `'emerald'`.
  */

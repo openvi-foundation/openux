@@ -76,8 +76,9 @@ export default definePreset<Record<string, unknown>>(aura, {
                 shadow,
                 closeButton: {
                     hoverBackground: '{surface.800}',
+                    // The contrast card inverts the scheme, so it takes the other scheme's focus ring.
                     focusRing: {
-                        color: '{focus.ring.color}',
+                        color: 'color-mix(in srgb, {surface.50}, transparent 60%)',
                         shadow: 'none'
                     }
                 }
@@ -93,8 +94,9 @@ export default definePreset<Record<string, unknown>>(aura, {
                 shadow,
                 closeButton: {
                     hoverBackground: '{surface.200}',
+                    // The contrast card inverts the scheme, so it takes the other scheme's focus ring.
                     focusRing: {
-                        color: '{focus.ring.color}',
+                        color: 'color-mix(in srgb, {surface.950}, transparent 55%)',
                         shadow: 'none'
                     }
                 }
