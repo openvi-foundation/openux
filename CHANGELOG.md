@@ -8,6 +8,23 @@ Each `@openuxkit/*` package is versioned and released on its own, so every entry
 
 ## [Unreleased]
 
+`@openuxkit/themes`, Nide preset only.
+
+### Changed
+
+- Tabs have a larger gap between the tab list and the panel (14px instead of 8px). They still add no outer spacing, so they line up with the content around them. In a container without padding, add the spacing to Tabs itself, e.g. `<Tabs class="p-4">`.
+- Checkbox and RadioButton have a stronger border when unchecked (at least 3:1), and the empty part of the Slider is easier to see.
+- Dark mode: Dialog, ConfirmDialog and Drawer sit on `{surface.900}` instead of `{surface.950}`, and the danger Button and Badge use `{red.600}`.
+- A standalone Paginator, Stepper panels, the Fieldset legend and Divider content no longer paint a background. A Paginator inside DataTable, TreeTable or DataView keeps its background.
+- Image has rounded corners, and ImageCompare has a larger, clearer handle.
+
+### Fixed
+
+- The sliding background in Tabs no longer covers the active tab's label on keyboard focus.
+- Inactive Tabs, ToggleButton and SelectButton labels in light mode went from 4.35:1 to 7.17:1 contrast.
+- ToggleButton and SelectButton follow their `size`: 32, 36 and 40px, like Button. They were always 36px.
+- The light error InlineMessage text fell to 4.47:1 contrast. It now uses `{red.700}`, like Message.
+
 ## [@openuxkit/themes 1.3.1] - 2026-11-26
 
 Nide preset only.

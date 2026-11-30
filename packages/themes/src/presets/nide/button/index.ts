@@ -308,11 +308,11 @@ export default definePreset<Record<string, unknown>>(aura, {
                         shadow: 'none'
                     }
                 },
-                // Opaque like Badge, so the colour does not change with the surface underneath.
+                // The same red as light mode. Hover goes darker, because white text on {red.500} is below 4.5:1.
                 danger: {
-                    background: 'color-mix(in srgb, {red.400}, {surface.950} 40%)',
-                    hoverBackground: 'color-mix(in srgb, {red.400}, {surface.950} 30%)',
-                    activeBackground: 'color-mix(in srgb, {red.400}, {surface.950} 20%)',
+                    background: '{red.600}',
+                    hoverBackground: '{red.700}',
+                    activeBackground: '{red.800}',
                     borderColor: 'transparent',
                     hoverBorderColor: 'transparent',
                     activeBorderColor: 'transparent',

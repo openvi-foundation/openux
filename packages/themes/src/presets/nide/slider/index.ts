@@ -24,7 +24,7 @@ export default definePreset<Record<string, unknown>>(aura, {
     colorScheme: {
         light: {
             track: {
-                background: '{surface.100}'
+                background: '{surface.200}'
             },
             handle: {
                 content: {
@@ -35,7 +35,7 @@ export default definePreset<Record<string, unknown>>(aura, {
         },
         dark: {
             track: {
-                background: '{surface.800}'
+                background: '{surface.700}'
             },
             handle: {
                 content: {

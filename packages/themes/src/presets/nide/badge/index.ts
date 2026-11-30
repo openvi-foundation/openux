@@ -46,7 +46,7 @@ export default definePreset<Record<string, unknown>>(aura, {
             },
             // Opaque, because OverlayBadge sits on icons and avatars.
             danger: {
-                background: 'color-mix(in srgb, {red.400}, {surface.950} 40%)',
+                background: '{red.600}',
                 color: '#ffffff'
             }
         }
