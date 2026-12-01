@@ -7,6 +7,10 @@ export default definePreset<Record<string, unknown>>(aura, {
         size: '1px',
         margin: '0 0 0 1.5625rem'
     },
+    // Aura paints the panel, which showed as a slab on a dark page.
+    steppanel: {
+        background: 'transparent'
+    },
     stepTitle: {
         activeColor: '{text.color}'
     },

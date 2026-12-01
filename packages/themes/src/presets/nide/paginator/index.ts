@@ -4,6 +4,7 @@ import type { PaginatorDesignTokens } from '@openuxkit/themes/types/paginator';
 
 export default definePreset<Record<string, unknown>>(aura, {
     root: {
+        background: 'transparent',
         padding: '0.5rem 1rem',
         gap: '0.25rem'
     },
@@ -19,6 +20,11 @@ export default definePreset<Record<string, unknown>>(aura, {
     css: `
 .p-paginator {
     font-size: 0.875rem;
+}
+
+/* Only a standalone paginator is see-through; inside these it continues their surface. */
+:is(.p-datatable, .p-treetable, .p-dataview) .p-paginator {
+    background: dt('content.background');
 }
 
 .p-paginator-page.p-paginator-page-selected {

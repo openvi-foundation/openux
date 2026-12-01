@@ -1,10 +1,11 @@
 import { definePreset } from '@openuxkit/styled';
 import aura from '@openuxkit/themes/aura/multiselect';
+import { filledPlaceholder } from '../filled';
 import { instantHover, overlayMotion } from '../motion';
 import type { MultiSelectDesignTokens } from '@openuxkit/themes/types/multiselect';
 
 export default definePreset<Record<string, unknown>>(aura, {
-    css: `${overlayMotion}${instantHover('li.p-multiselect-option')}
+    css: `${overlayMotion}${instantHover('li.p-multiselect-option')}${filledPlaceholder('.p-multiselect.p-variant-filled:not(.p-disabled) .p-multiselect-label.p-placeholder')}
 .p-multiselect-label {
     line-height: 1.25rem;
 }

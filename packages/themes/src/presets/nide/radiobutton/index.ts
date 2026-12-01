@@ -36,14 +36,14 @@ export default definePreset<Record<string, unknown>>(aura, {
     colorScheme: {
         light: {
             root: {
-                borderColor: '{surface.400}',
-                hoverBorderColor: '{surface.500}'
+                borderColor: '{surface.500}',
+                hoverBorderColor: '{surface.700}'
             }
         },
         dark: {
             root: {
-                borderColor: 'rgba(255, 255, 255, 0.3)',
-                hoverBorderColor: 'rgba(255, 255, 255, 0.45)'
+                borderColor: '{surface.500}',
+                hoverBorderColor: '{surface.300}'
             }
         }
     }

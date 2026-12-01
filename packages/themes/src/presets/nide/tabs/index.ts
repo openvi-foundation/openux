@@ -11,7 +11,6 @@ export default definePreset<Record<string, unknown>>(aura, {
         borderColor: 'transparent',
         hoverBorderColor: 'transparent',
         activeBorderColor: 'transparent',
-        color: '{text.muted.color}',
         hoverColor: '{text.color}',
         activeColor: '{text.color}',
         padding: '0.25rem 0.5rem',
@@ -22,13 +21,19 @@ export default definePreset<Record<string, unknown>>(aura, {
             offset: '0'
         }
     },
+    // Tabs adds no outer spacing, so it lines up with the content around it. In a container without
+    // padding, the spacing goes on Tabs itself, e.g. <Tabs class="p-4">.
     tabpanel: {
         background: 'transparent',
-        padding: '0.5rem 0 0 0'
+        padding: '0.875rem 0 0 0'
     },
     navButton: {
         background: '{tabs.tablist.background}',
-        width: '2rem'
+        width: '2rem',
+        // TabList clips its overflow, so the 3px ring is drawn fully inside.
+        focusRing: {
+            offset: '-3px'
+        }
     },
     // TabList positions the bar from script on every change, so it becomes the active pill and slides
     // between tabs. The tabs sit above it with a transparent active background.
@@ -44,7 +49,9 @@ export default definePreset<Record<string, unknown>>(aura, {
             tab: {
                 background: 'transparent',
                 hoverBackground: 'transparent',
-                activeBackground: 'transparent'
+                activeBackground: 'transparent',
+                // {text.muted.color} was 4.35:1 on the {surface.100} track.
+                color: '{surface.600}'
             },
             activeBar: {
                 background: '{surface.0}'
@@ -61,7 +68,8 @@ export default definePreset<Record<string, unknown>>(aura, {
                 background: 'transparent',
                 hoverBackground: 'transparent',
                 activeBackground: 'transparent',
-                activeBorderColor: 'rgba(255, 255, 255, 0.15)'
+                activeBorderColor: 'rgba(255, 255, 255, 0.15)',
+                color: '{text.muted.color}'
             },
             activeBar: {
                 background: 'color-mix(in srgb, {surface.800}, {surface.0} 5%)'
@@ -76,7 +84,9 @@ export default definePreset<Record<string, unknown>>(aura, {
     background: transparent;
 }
 
+/* Isolated, so the z-index of the tabs stays inside the list and never covers the scroll buttons. */
 .p-tablist-tab-list {
+    isolation: isolate;
     width: fit-content;
     padding: 3px;
     border-radius: dt('border.radius.lg');
@@ -100,6 +110,11 @@ export default definePreset<Record<string, unknown>>(aura, {
     border-radius: dt('border.radius.md');
     font-size: 0.875rem;
     line-height: 1.25rem;
+}
+
+/* The base focus style drops the tab to the bar's level, where the bar would cover its label. */
+.p-tab:not(.p-disabled):focus-visible {
+    z-index: 2;
 }
 
 .p-tablist-active-bar {

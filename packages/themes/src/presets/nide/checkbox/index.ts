@@ -52,18 +52,18 @@ export default definePreset<Record<string, unknown>>(aura, {
     }
 }
 `,
-    // The border is the only sign an empty checkbox exists; {form.field.border.color} was 1.26:1.
+    // The border is the only sign an empty checkbox exists, so it keeps 3:1 (WCAG 1.4.11) in both schemes.
     colorScheme: {
         light: {
             root: {
-                borderColor: '{surface.400}',
-                hoverBorderColor: '{surface.500}'
+                borderColor: '{surface.500}',
+                hoverBorderColor: '{surface.700}'
             }
         },
         dark: {
             root: {
-                borderColor: 'rgba(255, 255, 255, 0.3)',
-                hoverBorderColor: 'rgba(255, 255, 255, 0.45)'
+                borderColor: '{surface.500}',
+                hoverBorderColor: '{surface.300}'
             }
         }
     }

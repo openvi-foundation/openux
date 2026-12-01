@@ -1,5 +1,6 @@
 import { definePreset } from '@openuxkit/styled';
 import aura from '@openuxkit/themes/aura/autocomplete';
+import { filledPlaceholder } from '../filled';
 import { instantHover, overlayMotion } from '../motion';
 import type { AutoCompleteDesignTokens } from '@openuxkit/themes/types/autocomplete';
 
@@ -7,7 +8,7 @@ export default definePreset<Record<string, unknown>>(aura, {
     dropdown: {
         width: '2.25rem'
     },
-    css: `${overlayMotion}${instantHover('li.p-autocomplete-option')}
+    css: `${overlayMotion}${instantHover('li.p-autocomplete-option')}${filledPlaceholder('.p-autocomplete-input-multiple.p-variant-filled .p-autocomplete-input-chip input::placeholder')}
 .p-autocomplete-input-chip input {
     font-size: 0.875rem;
 }

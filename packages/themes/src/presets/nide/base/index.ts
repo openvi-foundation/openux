@@ -326,7 +326,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                         color: '{text.color}'
                     },
                     modal: {
-                        background: '{surface.950}',
+                        background: '{surface.900}',
                         borderColor: 'rgba(255, 255, 255, 0.1)',
                         color: '{text.color}'
                     }

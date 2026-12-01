@@ -194,23 +194,52 @@ export default Nide;
 
 const shades = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
 
+// WCAG contrast of white text on a hex colour.
+function whiteContrast(hex: string) {
+    const [r, g, b] = [1, 3, 5].map((start) => {
+        const channel = parseInt(hex.slice(start, start + 2), 16) / 255;
+
+        return channel <= 0.03928 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
+    });
+
+    return 1.05 / (0.2126 * r + 0.7152 * g + 0.0722 * b + 0.05);
+}
+
+// The first shade from 600 up that keeps white text at 4.5:1. A palette Nide does not ship cannot be
+// measured here, so it gets 600.
+function brandShade(color: string) {
+    const palette = (Nide.primitive as Record<string, Record<number, string> | undefined> | undefined)?.[color];
+
+    return [600, 700].find((shade) => palette?.[shade] && whiteContrast(palette[shade]) >= 4.5) ?? 600;
+}
+
 /**
  * Nide with a brand colour as primary, e.g. `nideBrand('indigo')`.
  *
  * Nide maps primary to its 900 shade, which suits the neutral default but turns a brand colour
- * into near-navy. A brand palette gets 600 with white text in light mode and 400 in dark mode.
+ * into near-navy. A brand palette gets white text on 600 in light mode, or on 700 where 600 is too
+ * light for it (such as emerald or amber), and 400 in dark mode.
  */
 export function nideBrand(color: string): Preset<NideBaseDesignTokens> {
+    const main = brandShade(color);
+    // Outlined and text buttons put the brand colour on a tint of itself, so the label is one shade darker
+    // than the filled button and the tints are as light as the severity ones. This keeps it at 4.5:1.
+    const tinted = {
+        hoverBackground: '{primary.50}',
+        activeBackground: '{primary.100}',
+        color: '{primary.hover.color}'
+    };
+
     return definePreset<Record<string, unknown>>(Nide, {
         semantic: {
             primary: Object.fromEntries(shades.map((shade) => [shade, `{${color}.${shade}}`])),
             colorScheme: {
                 light: {
                     primary: {
-                        color: '{primary.600}',
+                        color: `{primary.${main}}`,
                         contrastColor: '#ffffff',
-                        hoverColor: '{primary.700}',
-                        activeColor: '{primary.800}'
+                        hoverColor: `{primary.${main + 100}}`,
+                        activeColor: `{primary.${main + 200}}`
                     }
                 },
                 dark: {
@@ -219,6 +248,16 @@ export function nideBrand(color: string): Preset<NideBaseDesignTokens> {
                         contrastColor: '{primary.950}',
                         hoverColor: '{primary.300}',
                         activeColor: '{primary.200}'
+                    }
+                }
+            }
+        },
+        components: {
+            button: {
+                colorScheme: {
+                    light: {
+                        outlined: { primary: tinted },
+                        text: { primary: tinted }
                     }
                 }
             }

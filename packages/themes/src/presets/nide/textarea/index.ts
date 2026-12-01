@@ -1,12 +1,13 @@
 import { definePreset } from '@openuxkit/styled';
 import aura from '@openuxkit/themes/aura/textarea';
+import { filledPlaceholder } from '../filled';
 import type { TextareaDesignTokens } from '@openuxkit/themes/types/textarea';
 
 export default definePreset<Record<string, unknown>>(aura, {
     root: {
         paddingY: '0.5rem'
     },
-    css: `
+    css: `${filledPlaceholder('.p-textarea.p-variant-filled::placeholder')}
 .p-textarea {
     min-height: 4rem;
     line-height: 1.25rem;

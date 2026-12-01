@@ -4,6 +4,8 @@ import type { FieldsetDesignTokens } from '@openuxkit/themes/types/fieldset';
 
 export default definePreset<Record<string, unknown>>(aura, {
     legend: {
+        // The browser already breaks the border behind the legend, so it needs no background of its own.
+        background: 'transparent',
         fontWeight: '500'
     },
     css: `
