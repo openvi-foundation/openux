@@ -8,11 +8,17 @@ export default definePreset<Record<string, unknown>>(aura, {
         height: '1.125rem',
         checkedBackground: '{form.field.background}',
         checkedHoverBackground: '{form.field.background}',
+        // The resting border is already {surface.500}, so an unchecked radio takes the field focus colour.
+        // The 1px border and 1px ring make one 2px line.
         focusBorderColor: '{form.field.focus.border.color}',
+        focusRing: {
+            width: '1px',
+            color: '{form.field.focus.border.color}'
+        },
         // A checked radio keeps a primary ring, like a checked checkbox is filled with primary.
         checkedBorderColor: '{primary.color}',
         checkedHoverBorderColor: '{primary.hover.color}',
-        checkedFocusBorderColor: '{form.field.focus.border.color}',
+        checkedFocusBorderColor: '{focus.ring.color}',
         sm: {
             width: '1rem',
             height: '1rem'
@@ -33,6 +39,12 @@ export default definePreset<Record<string, unknown>>(aura, {
             size: '0.75rem'
         }
     },
+    css: `
+/* Checked, the border and ring are both the shared grey, because the resting border is primary. */
+.p-radiobutton-checked:not(.p-disabled):has(.p-radiobutton-input:focus-visible) .p-radiobutton-box {
+    outline-color: dt('focus.ring.color');
+}
+`,
     colorScheme: {
         light: {
             root: {

@@ -16,9 +16,6 @@ export default definePreset<Record<string, unknown>>(aura, {
             width: 'calc(1rem - 2px)',
             height: 'calc(1rem - 2px)',
             shadow: '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1)'
-        },
-        focusRing: {
-            width: '4px'
         }
     },
     colorScheme: {
@@ -46,9 +43,9 @@ export default definePreset<Record<string, unknown>>(aura, {
         }
     },
     css: `
-/* Half strength on hover, so keyboard focus (full ring) still reads differently from the pointer. */
+/* Soft on hover, so keyboard focus (a thin, full-strength ring) still reads differently from the pointer. */
 .p-slider:not(.p-disabled) .p-slider-handle:hover {
-    box-shadow: 0 0 0 4px color-mix(in srgb, dt('focus.ring.color'), transparent 50%);
+    box-shadow: 0 0 0 4px color-mix(in srgb, dt('focus.ring.color'), transparent 60%);
 }
 
 /* The handle grows a little while it is dragged. */

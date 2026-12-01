@@ -30,9 +30,9 @@ export default definePreset<Record<string, unknown>>(aura, {
     navButton: {
         background: '{tabs.tablist.background}',
         width: '2rem',
-        // TabList clips its overflow, so the 3px ring is drawn fully inside.
+        // TabList clips its overflow, so the 2px ring is drawn fully inside.
         focusRing: {
-            offset: '-3px'
+            offset: '-2px'
         }
     },
     // TabList positions the bar from script on every change, so it becomes the active pill and slides

@@ -8,7 +8,13 @@ export default definePreset<Record<string, unknown>>(aura, {
         borderRadius: '{border.radius.xs}',
         width: '1.125rem',
         height: '1.125rem',
+        // The resting border is already {surface.500}, so an unchecked box takes the field focus colour.
+        // The 1px border and 1px ring make one 2px line.
         focusBorderColor: '{form.field.focus.border.color}',
+        focusRing: {
+            width: '1px',
+            color: '{form.field.focus.border.color}'
+        },
         sm: {
             width: '1rem',
             height: '1rem'
@@ -32,6 +38,13 @@ export default definePreset<Record<string, unknown>>(aura, {
     // so boxes that render already checked (page load, a DataTable page change) do not animate, and
     // hovering or tabbing onto a checked box does not replay it.
     css: `
+/* Checked, the ring goes back to the shared grey, which shows against the primary colour,
+   and to its full width, because the border blends into the fill. */
+.p-checkbox-checked:not(.p-disabled):has(.p-checkbox-input:focus-visible) .p-checkbox-box {
+    outline-color: dt('focus.ring.color');
+    outline-width: dt('focus.ring.width');
+}
+
 .p-checkbox:not(.p-disabled):is(:hover, :has(.p-checkbox-input:focus-visible)) .p-checkbox-icon {
     transition:
         transform 180ms cubic-bezier(0.16, 1, 0.3, 1),

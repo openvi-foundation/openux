@@ -31,8 +31,10 @@ export default definePreset<Record<string, unknown>>(aura, {
     box-shadow: inset 0 0 0 1px dt('form.field.border.color'), dt('form.field.shadow');
 }
 
+/* The inset border and the 1px ring make one 2px line. */
 .p-paginator-page.p-paginator-page-selected:focus-visible {
-    box-shadow: inset 0 0 0 1px dt('form.field.focus.border.color');
+    box-shadow: inset 0 0 0 1px dt('focus.ring.color');
+    outline-width: 1px;
 }
 `
 } satisfies PaginatorDesignTokens) as PaginatorDesignTokens;

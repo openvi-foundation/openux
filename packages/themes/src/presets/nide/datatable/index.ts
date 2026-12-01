@@ -13,7 +13,18 @@ export default definePreset<Record<string, unknown>>(aura, {
     headerCell: {
         selectedBackground: '{content.background}',
         selectedColor: '{text.color}',
-        padding: '0.625rem 0.5rem'
+        padding: '0.625rem 0.5rem',
+        focusRing: {
+            width: '1px',
+            color: '{form.field.focus.border.color}'
+        }
+    },
+    // A 1px line fits inside the row, so it is not clipped, and it stays clear on a selected row.
+    row: {
+        focusRing: {
+            width: '1px',
+            color: '{form.field.focus.border.color}'
+        }
     },
     columnTitle: {
         fontWeight: '500'

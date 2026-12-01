@@ -8,6 +8,22 @@ Each `@openuxkit/*` package is versioned and released on its own, so every entry
 
 ## [Unreleased]
 
+## [@openuxkit/themes 1.4.1] - 2026-12-02
+
+Nide preset only.
+
+### Changed
+
+- Focused text and select fields have one 1px line, `{surface.900}` in light mode and `{surface.200}` in dark mode, instead of a 3px ring. In forced colors mode they show a 2px outline.
+- The focus ring on other components, such as Button and Tabs, is a solid 2px line, `{surface.500}` in light mode and `{surface.400}` in dark mode, instead of a translucent 3px ring (4px on the Slider handle). It sits against the edge of the component and keeps at least 3:1 against the page and against selected DataTable and TreeTable rows and Tree nodes. The close button of a contrast Toast uses the other scheme's color, because its card is inverted.
+- Checkbox, RadioButton and the selected Paginator page show focus as a single 2px line. It uses the field focus color on an unchecked Checkbox or RadioButton, and the ring color on a checked RadioButton and the selected page. A checked Checkbox has the 2px ring.
+- DataTable and TreeTable rows and sortable headers, and Tree nodes, show focus as a 1px line inside the edge, in the field focus color.
+- The light focus ring color is now set in `semantic.focusRing.color`, and the dark one in `semantic.colorScheme.dark.focusRing.color`. An override in `semantic.colorScheme.light.focusRing` still works.
+
+### Fixed
+
+- An unchecked ToggleSwitch uses the field focus color for its ring, so the ring no longer blends into the track.
+
 ## [@openuxkit/themes 1.4.0] - 2026-12-01
 
 Nide preset only.

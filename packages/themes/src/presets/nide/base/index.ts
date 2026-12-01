@@ -34,11 +34,12 @@ export default definePreset<Record<string, unknown>>(aura, {
     },
     semantic: {
         transitionDuration: '0.15s',
+        // Sits flush against the control. In light mode {surface.500} is 4.74:1 on the page and 3.76:1 on a
+        // selected Tree node ({surface.200}). Dark mode overrides the colour below.
         focusRing: {
-            width: '3px',
+            width: '2px',
             style: 'solid',
-            // 3.16:1 on white; the old {surface.400} at 50% was 1.53:1 (WCAG 1.4.11 needs 3:1).
-            color: 'color-mix(in srgb, {surface.950}, transparent 55%)',
+            color: '{surface.500}',
             offset: '0',
             shadow: 'none'
         },
@@ -73,10 +74,12 @@ export default definePreset<Record<string, unknown>>(aura, {
                 paddingY: '0.5625rem'
             },
             borderRadius: '{border.radius.md}',
+            // Fields show focus on click too, so only their 1px border changes. The outline stays transparent
+            // and shows up only in forced colors mode, where the border colour cannot signal focus.
             focusRing: {
-                width: '3px',
+                width: '2px',
                 style: 'solid',
-                color: '{focus.ring.color}',
+                color: 'transparent',
                 offset: '0',
                 shadow: '{form.field.shadow}'
             },
@@ -155,9 +158,6 @@ export default definePreset<Record<string, unknown>>(aura, {
                     color: '{surface.900}',
                     focusColor: '{surface.900}'
                 },
-                focusRing: {
-                    color: 'color-mix(in srgb, {surface.950}, transparent 55%)'
-                },
                 mask: {
                     background: 'rgba(0, 0, 0, 0.5)',
                     color: '{surface.200}'
@@ -170,7 +170,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     filledFocusBackground: '{surface.100}',
                     borderColor: '{surface.200}',
                     hoverBorderColor: '{surface.300}',
-                    focusBorderColor: '{surface.400}',
+                    focusBorderColor: '{surface.900}',
                     invalidBorderColor: '{red.600}',
                     color: '{surface.950}',
                     disabledColor: '{surface.400}',
@@ -271,9 +271,9 @@ export default definePreset<Record<string, unknown>>(aura, {
                     color: '{surface.50}',
                     focusColor: '{surface.50}'
                 },
-                // 3.72:1 on {surface.900}; the old {surface.500} at 50% was 1.87:1.
+                // {surface.500} was 2.19:1 on a selected Tree node ({surface.700}); this is 4.11:1.
                 focusRing: {
-                    color: 'color-mix(in srgb, {surface.50}, transparent 60%)'
+                    color: '{surface.400}'
                 },
                 mask: {
                     background: 'rgba(0, 0, 0, 0.5)',
@@ -288,7 +288,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                     filledFocusBackground: '{surface.800}',
                     borderColor: 'rgba(255, 255, 255, 0.15)',
                     hoverBorderColor: 'rgba(255, 255, 255, 0.25)',
-                    focusBorderColor: '{surface.500}',
+                    focusBorderColor: '{surface.200}',
                     invalidBorderColor: '{red.400}',
                     color: '{surface.50}',
                     disabledColor: '{surface.500}',

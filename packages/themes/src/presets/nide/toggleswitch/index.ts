@@ -9,13 +9,22 @@ export default definePreset<Record<string, unknown>>(aura, {
         height: '1.125rem',
         borderRadius: '9999px',
         gap: '1px',
-        slideDuration: '0.15s'
+        slideDuration: '0.15s',
+        // The shared grey ring would blend into the grey track of an unchecked switch.
+        focusRing: {
+            color: '{form.field.focus.border.color}'
+        }
     },
     handle: {
         size: '1rem'
     },
     // The handle stretches while pressed, like a native switch, and keeps its far edge in place when checked.
     css: `
+/* Checked, the ring goes back to the shared grey, which shows against the primary colour. */
+.p-toggleswitch-checked:not(.p-disabled):has(.p-toggleswitch-input:focus-visible) .p-toggleswitch-slider {
+    outline-color: dt('focus.ring.color');
+}
+
 .p-toggleswitch-handle {
     transition-property: background, color, inset-inline-start, width, box-shadow;
 }

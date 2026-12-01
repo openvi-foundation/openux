@@ -4,8 +4,13 @@ import type { TreeDesignTokens } from '@openuxkit/themes/types/tree';
 import { instantHover } from '../motion';
 
 export default definePreset<Record<string, unknown>>(aura, {
+    // A 1px line fits inside the node, so it is not clipped, and it stays clear on a selected node.
     node: {
-        borderRadius: '{border.radius.sm}'
+        borderRadius: '{border.radius.sm}',
+        focusRing: {
+            width: '1px',
+            color: '{form.field.focus.border.color}'
+        }
     },
     nodeToggleButton: {
         borderRadius: '{border.radius.sm}',
