@@ -163,7 +163,8 @@ export default definePreset<Record<string, unknown>>(aura, {
                     hoverBackground: '{blue.50}',
                     activeBackground: '{blue.100}',
                     borderColor: '{blue.200}',
-                    color: '{blue.600}'
+                    // {blue.600} was 4.24:1 on the {blue.100} pressed background.
+                    color: '{blue.700}'
                 },
                 warn: {
                     hoverBackground: '{amber.50}',
@@ -216,7 +217,7 @@ export default definePreset<Record<string, unknown>>(aura, {
                 info: {
                     hoverBackground: '{blue.50}',
                     activeBackground: '{blue.100}',
-                    color: '{blue.600}'
+                    color: '{blue.700}'
                 },
                 warn: {
                     hoverBackground: '{amber.50}',

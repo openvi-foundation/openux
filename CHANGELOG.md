@@ -14,13 +14,14 @@ Each `@openuxkit/*` package is versioned and released on its own, so every entry
 
 - Tabs have a larger gap between the tab list and the panel (14px instead of 8px). They still add no outer spacing, so they line up with the content around them. In a container without padding, add the spacing to Tabs itself, e.g. `<Tabs class="p-4">`.
 - Checkbox and RadioButton have a stronger border when unchecked (at least 3:1), and the empty part of the Slider is easier to see.
-- Dark mode: Dialog, ConfirmDialog and Drawer sit on `{surface.900}` instead of `{surface.950}`, and the danger Button and Badge use `{red.600}`.
+- Dark mode: Dialog, ConfirmDialog and Drawer sit on `{surface.900}` instead of `{surface.950}`, and the danger Button, Badge and Tag use `{red.600}`.
 - A standalone Paginator, Stepper panels, the Fieldset legend and Divider content no longer paint a background. A Paginator inside DataTable, TreeTable or DataView keeps its background.
 - Image has rounded corners, and ImageCompare has a larger, clearer handle.
 
 ### Fixed
 
 - The sliding background in Tabs no longer covers the active tab's label on keyboard focus.
+- The scroll buttons in Tabs are no longer covered by the tabs, which also took their clicks. The previous button was covered all the time, and both were covered on keyboard focus.
 - Inactive Tabs, ToggleButton and SelectButton labels in light mode went from 4.35:1 to 7.17:1 contrast.
 - ToggleButton and SelectButton follow their `size`: 32, 36 and 40px, like Button. They were always 36px.
 - The light error InlineMessage text fell to 4.47:1 contrast. It now uses `{red.700}`, like Message.
@@ -31,6 +32,7 @@ Each `@openuxkit/*` package is versioned and released on its own, so every entry
 - Filled MultiSelect, TreeSelect, CascadeSelect, Textarea, AutoComplete (multiple) and InputChips placeholders in light mode went from 4.35:1 to 6.42:1, like InputText and Select.
 - A disabled filled Select shows its placeholder in the disabled colour again.
 - Light outlined and text Buttons keep their label at 4.5:1 or more on hover. Danger uses `{red.700}` (it was 4.41:1). With `nideBrand()`, the label is one shade darker and the hover and pressed backgrounds are lighter (hover was as low as 3.91:1).
+- Light outlined and text info Buttons use `{blue.700}`, so their label also stays above 4.5:1 when pressed (it was 4.24:1).
 
 ## [@openuxkit/themes 1.3.1] - 2026-11-26
 

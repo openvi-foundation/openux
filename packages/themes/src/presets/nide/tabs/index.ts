@@ -84,7 +84,9 @@ export default definePreset<Record<string, unknown>>(aura, {
     background: transparent;
 }
 
+/* Isolated, so the z-index of the tabs stays inside the list and never covers the scroll buttons. */
 .p-tablist-tab-list {
+    isolation: isolate;
     width: fit-content;
     padding: 3px;
     border-radius: dt('border.radius.lg');

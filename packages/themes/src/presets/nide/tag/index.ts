@@ -63,9 +63,8 @@ export default definePreset<Record<string, unknown>>(aura, {
                 background: '{amber.400}',
                 color: '{amber.950}'
             },
-            // Opaque like Badge, so the colour does not change with the surface underneath.
             danger: {
-                background: 'color-mix(in srgb, {red.400}, {surface.950} 40%)',
+                background: '{red.600}',
                 color: '#ffffff'
             },
             contrast: {
