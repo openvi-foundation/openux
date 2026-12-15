@@ -8,6 +8,12 @@ Each `@openuxkit/*` package is versioned and released on its own, so every entry
 
 ## [Unreleased]
 
+## [@openuxkit/utils 1.0.2] - 2026-12-15
+
+### Fixed
+
+- `isEmpty()` is fast on large arrays. An array with a length but no items, such as `new Array(3)`, is no longer empty. ([openvue#297](https://github.com/openvi-foundation/openvue/issues/297))
+
 ## [@openuxkit/themes 1.4.1] - 2026-12-02
 
 Nide preset only.
