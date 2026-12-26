@@ -60,16 +60,20 @@ export const css: CheckboxTokenSections.CSS = /*css*/ `
     border-width: 2px;
 }
 
-.p-checkbox:not(.p-disabled):has(.p-checkbox-input:hover) {
-    box-shadow: 0 0 1px 10px color-mix(in srgb, dt('text.color'), transparent 96%);
+@media (hover: hover) {
+    .p-checkbox:not(.p-disabled):has(.p-checkbox-input:hover) {
+        box-shadow: 0 0 1px 10px color-mix(in srgb, dt('text.color'), transparent 96%);
+    }
 }
 
 .p-checkbox:not(.p-disabled):has(.p-checkbox-input:focus-visible) {
     box-shadow: 0 0 1px 10px color-mix(in srgb, dt('text.color'), transparent 88%);
 }
 
-.p-checkbox-checked:not(.p-disabled):has(.p-checkbox-input:hover) {
-    box-shadow: 0 0 1px 10px color-mix(in srgb, dt('checkbox.checked.background'), transparent 92%);
+@media (hover: hover) {
+    .p-checkbox-checked:not(.p-disabled):has(.p-checkbox-input:hover) {
+        box-shadow: 0 0 1px 10px color-mix(in srgb, dt('checkbox.checked.background'), transparent 92%);
+    }
 }
 
 .p-checkbox-checked:not(.p-disabled):has(.p-checkbox-input:focus-visible) {

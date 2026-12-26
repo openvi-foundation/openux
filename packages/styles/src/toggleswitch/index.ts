@@ -71,24 +71,26 @@ export const style = /*css*/ `
         inset-inline-start: calc(dt('toggleswitch.width') - calc(dt('toggleswitch.handle.size') + dt('toggleswitch.gap')));
     }
 
-    .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover) .p-toggleswitch-slider {
-        background: dt('toggleswitch.hover.background');
-        border-color: dt('toggleswitch.hover.border.color');
-    }
+    @media (hover: hover) {
+        .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover) .p-toggleswitch-slider {
+            background: dt('toggleswitch.hover.background');
+            border-color: dt('toggleswitch.hover.border.color');
+        }
 
-    .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover) .p-toggleswitch-handle {
-        background: dt('toggleswitch.handle.hover.background');
-        color: dt('toggleswitch.handle.hover.color');
-    }
+        .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover) .p-toggleswitch-handle {
+            background: dt('toggleswitch.handle.hover.background');
+            color: dt('toggleswitch.handle.hover.color');
+        }
 
-    .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover).p-toggleswitch-checked .p-toggleswitch-slider {
-        background: dt('toggleswitch.checked.hover.background');
-        border-color: dt('toggleswitch.checked.hover.border.color');
-    }
+        .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover).p-toggleswitch-checked .p-toggleswitch-slider {
+            background: dt('toggleswitch.checked.hover.background');
+            border-color: dt('toggleswitch.checked.hover.border.color');
+        }
 
-    .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover).p-toggleswitch-checked .p-toggleswitch-handle {
-        background: dt('toggleswitch.handle.checked.hover.background');
-        color: dt('toggleswitch.handle.checked.hover.color');
+        .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:hover).p-toggleswitch-checked .p-toggleswitch-handle {
+            background: dt('toggleswitch.handle.checked.hover.background');
+            color: dt('toggleswitch.handle.checked.hover.color');
+        }
     }
 
     .p-toggleswitch:not(.p-disabled):has(.p-toggleswitch-input:focus-visible) .p-toggleswitch-slider {

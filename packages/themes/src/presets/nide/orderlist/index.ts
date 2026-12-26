@@ -19,9 +19,11 @@ export default definePreset<Record<string, unknown>>(aura, {
     color: dt('text.muted.color');
 }
 
-.p-orderlist-controls .p-button:not(:disabled):hover {
-    background: dt('content.hover.background');
-    color: dt('text.color');
+@media (hover: hover) {
+    .p-orderlist-controls .p-button:not(:disabled):hover {
+        background: dt('content.hover.background');
+        color: dt('text.color');
+    }
 }
 `
 } satisfies OrderListDesignTokens) as OrderListDesignTokens;
