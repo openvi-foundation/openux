@@ -8,6 +8,10 @@ Each `@openuxkit/*` package is versioned and released on its own, so every entry
 
 ## [Unreleased]
 
+### Fixed
+
+- `@openuxkit/styles` and `@openuxkit/themes`: Button, Checkbox, RadioButton, ToggleButton, and ToggleSwitch no longer retain hover highlighting after a tap on touch devices. ([#10](https://github.com/openvi-foundation/openux/issues/10))
+
 ## [@openuxkit/utils 1.0.2] - 2026-12-15
 
 ### Fixed

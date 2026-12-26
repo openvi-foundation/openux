@@ -40,9 +40,11 @@ export const style = /*css*/ `
             box-shadow dt('togglebutton.transition.duration');
     }
 
-    .p-togglebutton:not(:disabled):not(.p-togglebutton-checked):hover {
-        background: dt('togglebutton.hover.background');
-        color: dt('togglebutton.hover.color');
+    @media (hover: hover) {
+        .p-togglebutton:not(:disabled):not(.p-togglebutton-checked):hover {
+            background: dt('togglebutton.hover.background');
+            color: dt('togglebutton.hover.color');
+        }
     }
 
     .p-togglebutton.p-togglebutton-checked {
@@ -84,8 +86,10 @@ export const style = /*css*/ `
         color: dt('togglebutton.icon.color');
     }
 
-    .p-togglebutton:not(:disabled):not(.p-togglebutton-checked):hover .p-togglebutton-icon {
-        color: dt('togglebutton.icon.hover.color');
+    @media (hover: hover) {
+        .p-togglebutton:not(:disabled):not(.p-togglebutton-checked):hover .p-togglebutton-icon {
+            color: dt('togglebutton.icon.hover.color');
+        }
     }
 
     .p-togglebutton.p-togglebutton-checked .p-togglebutton-icon {

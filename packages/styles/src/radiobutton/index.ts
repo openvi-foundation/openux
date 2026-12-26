@@ -55,8 +55,10 @@ export const style = /*css*/ `
         transform: translateZ(0) scale(0.1);
     }
 
-    .p-radiobutton:not(.p-disabled):has(.p-radiobutton-input:hover) .p-radiobutton-box {
-        border-color: dt('radiobutton.hover.border.color');
+    @media (hover: hover) {
+        .p-radiobutton:not(.p-disabled):has(.p-radiobutton-input:hover) .p-radiobutton-box {
+            border-color: dt('radiobutton.hover.border.color');
+        }
     }
 
     .p-radiobutton-checked .p-radiobutton-box {
@@ -70,13 +72,15 @@ export const style = /*css*/ `
         visibility: visible;
     }
 
-    .p-radiobutton-checked:not(.p-disabled):has(.p-radiobutton-input:hover) .p-radiobutton-box {
-        border-color: dt('radiobutton.checked.hover.border.color');
-        background: dt('radiobutton.checked.hover.background');
-    }
+    @media (hover: hover) {
+        .p-radiobutton-checked:not(.p-disabled):has(.p-radiobutton-input:hover) .p-radiobutton-box {
+            border-color: dt('radiobutton.checked.hover.border.color');
+            background: dt('radiobutton.checked.hover.background');
+        }
 
-    .p-radiobutton:not(.p-disabled):has(.p-radiobutton-input:hover).p-radiobutton-checked .p-radiobutton-box .p-radiobutton-icon {
-        background: dt('radiobutton.icon.checked.hover.color');
+        .p-radiobutton:not(.p-disabled):has(.p-radiobutton-input:hover).p-radiobutton-checked .p-radiobutton-box .p-radiobutton-icon {
+            background: dt('radiobutton.icon.checked.hover.color');
+        }
     }
 
     .p-radiobutton:not(.p-disabled):has(.p-radiobutton-input:focus-visible) .p-radiobutton-box {
@@ -102,8 +106,10 @@ export const style = /*css*/ `
         background: dt('radiobutton.checked.background');
     }
 
-    .p-radiobutton.p-variant-filled:not(.p-disabled):has(.p-radiobutton-input:hover).p-radiobutton-checked .p-radiobutton-box {
-        background: dt('radiobutton.checked.hover.background');
+    @media (hover: hover) {
+        .p-radiobutton.p-variant-filled:not(.p-disabled):has(.p-radiobutton-input:hover).p-radiobutton-checked .p-radiobutton-box {
+            background: dt('radiobutton.checked.hover.background');
+        }
     }
 
     .p-radiobutton.p-disabled {

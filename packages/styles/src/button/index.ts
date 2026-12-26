@@ -118,10 +118,12 @@ export const style = /*css*/ `
         width: dt('button.icon.only.width');
     }
 
-    .p-button:not(:disabled):hover {
-        background: dt('button.primary.hover.background');
-        border: 1px solid dt('button.primary.hover.border.color');
-        color: dt('button.primary.hover.color');
+    @media (hover: hover) {
+        .p-button:not(:disabled):hover {
+            background: dt('button.primary.hover.background');
+            border: 1px solid dt('button.primary.hover.border.color');
+            color: dt('button.primary.hover.color');
+        }
     }
 
     .p-button:not(:disabled):active {
@@ -156,10 +158,12 @@ export const style = /*css*/ `
         color: dt('button.secondary.color');
     }
 
-    .p-button-secondary:not(:disabled):hover {
-        background: dt('button.secondary.hover.background');
-        border: 1px solid dt('button.secondary.hover.border.color');
-        color: dt('button.secondary.hover.color');
+    @media (hover: hover) {
+        .p-button-secondary:not(:disabled):hover {
+            background: dt('button.secondary.hover.background');
+            border: 1px solid dt('button.secondary.hover.border.color');
+            color: dt('button.secondary.hover.color');
+        }
     }
 
     .p-button-secondary:not(:disabled):active {
@@ -179,10 +183,12 @@ export const style = /*css*/ `
         color: dt('button.success.color');
     }
 
-    .p-button-success:not(:disabled):hover {
-        background: dt('button.success.hover.background');
-        border: 1px solid dt('button.success.hover.border.color');
-        color: dt('button.success.hover.color');
+    @media (hover: hover) {
+        .p-button-success:not(:disabled):hover {
+            background: dt('button.success.hover.background');
+            border: 1px solid dt('button.success.hover.border.color');
+            color: dt('button.success.hover.color');
+        }
     }
 
     .p-button-success:not(:disabled):active {
@@ -202,10 +208,12 @@ export const style = /*css*/ `
         color: dt('button.info.color');
     }
 
-    .p-button-info:not(:disabled):hover {
-        background: dt('button.info.hover.background');
-        border: 1px solid dt('button.info.hover.border.color');
-        color: dt('button.info.hover.color');
+    @media (hover: hover) {
+        .p-button-info:not(:disabled):hover {
+            background: dt('button.info.hover.background');
+            border: 1px solid dt('button.info.hover.border.color');
+            color: dt('button.info.hover.color');
+        }
     }
 
     .p-button-info:not(:disabled):active {
@@ -225,10 +233,12 @@ export const style = /*css*/ `
         color: dt('button.warn.color');
     }
 
-    .p-button-warn:not(:disabled):hover {
-        background: dt('button.warn.hover.background');
-        border: 1px solid dt('button.warn.hover.border.color');
-        color: dt('button.warn.hover.color');
+    @media (hover: hover) {
+        .p-button-warn:not(:disabled):hover {
+            background: dt('button.warn.hover.background');
+            border: 1px solid dt('button.warn.hover.border.color');
+            color: dt('button.warn.hover.color');
+        }
     }
 
     .p-button-warn:not(:disabled):active {
@@ -248,10 +258,12 @@ export const style = /*css*/ `
         color: dt('button.help.color');
     }
 
-    .p-button-help:not(:disabled):hover {
-        background: dt('button.help.hover.background');
-        border: 1px solid dt('button.help.hover.border.color');
-        color: dt('button.help.hover.color');
+    @media (hover: hover) {
+        .p-button-help:not(:disabled):hover {
+            background: dt('button.help.hover.background');
+            border: 1px solid dt('button.help.hover.border.color');
+            color: dt('button.help.hover.color');
+        }
     }
 
     .p-button-help:not(:disabled):active {
@@ -271,10 +283,12 @@ export const style = /*css*/ `
         color: dt('button.danger.color');
     }
 
-    .p-button-danger:not(:disabled):hover {
-        background: dt('button.danger.hover.background');
-        border: 1px solid dt('button.danger.hover.border.color');
-        color: dt('button.danger.hover.color');
+    @media (hover: hover) {
+        .p-button-danger:not(:disabled):hover {
+            background: dt('button.danger.hover.background');
+            border: 1px solid dt('button.danger.hover.border.color');
+            color: dt('button.danger.hover.color');
+        }
     }
 
     .p-button-danger:not(:disabled):active {
@@ -294,10 +308,12 @@ export const style = /*css*/ `
         color: dt('button.contrast.color');
     }
 
-    .p-button-contrast:not(:disabled):hover {
-        background: dt('button.contrast.hover.background');
-        border: 1px solid dt('button.contrast.hover.border.color');
-        color: dt('button.contrast.hover.color');
+    @media (hover: hover) {
+        .p-button-contrast:not(:disabled):hover {
+            background: dt('button.contrast.hover.background');
+            border: 1px solid dt('button.contrast.hover.border.color');
+            color: dt('button.contrast.hover.color');
+        }
     }
 
     .p-button-contrast:not(:disabled):active {
@@ -317,10 +333,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.primary.color');
     }
 
-    .p-button-outlined:not(:disabled):hover {
-        background: dt('button.outlined.primary.hover.background');
-        border-color: dt('button.outlined.primary.border.color');
-        color: dt('button.outlined.primary.color');
+    @media (hover: hover) {
+        .p-button-outlined:not(:disabled):hover {
+            background: dt('button.outlined.primary.hover.background');
+            border-color: dt('button.outlined.primary.border.color');
+            color: dt('button.outlined.primary.color');
+        }
     }
 
     .p-button-outlined:not(:disabled):active {
@@ -334,10 +352,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.secondary.color');
     }
 
-    .p-button-outlined.p-button-secondary:not(:disabled):hover {
-        background: dt('button.outlined.secondary.hover.background');
-        border-color: dt('button.outlined.secondary.border.color');
-        color: dt('button.outlined.secondary.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-secondary:not(:disabled):hover {
+            background: dt('button.outlined.secondary.hover.background');
+            border-color: dt('button.outlined.secondary.border.color');
+            color: dt('button.outlined.secondary.color');
+        }
     }
 
     .p-button-outlined.p-button-secondary:not(:disabled):active {
@@ -351,10 +371,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.success.color');
     }
 
-    .p-button-outlined.p-button-success:not(:disabled):hover {
-        background: dt('button.outlined.success.hover.background');
-        border-color: dt('button.outlined.success.border.color');
-        color: dt('button.outlined.success.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-success:not(:disabled):hover {
+            background: dt('button.outlined.success.hover.background');
+            border-color: dt('button.outlined.success.border.color');
+            color: dt('button.outlined.success.color');
+        }
     }
 
     .p-button-outlined.p-button-success:not(:disabled):active {
@@ -368,10 +390,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.info.color');
     }
 
-    .p-button-outlined.p-button-info:not(:disabled):hover {
-        background: dt('button.outlined.info.hover.background');
-        border-color: dt('button.outlined.info.border.color');
-        color: dt('button.outlined.info.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-info:not(:disabled):hover {
+            background: dt('button.outlined.info.hover.background');
+            border-color: dt('button.outlined.info.border.color');
+            color: dt('button.outlined.info.color');
+        }
     }
 
     .p-button-outlined.p-button-info:not(:disabled):active {
@@ -385,10 +409,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.warn.color');
     }
 
-    .p-button-outlined.p-button-warn:not(:disabled):hover {
-        background: dt('button.outlined.warn.hover.background');
-        border-color: dt('button.outlined.warn.border.color');
-        color: dt('button.outlined.warn.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-warn:not(:disabled):hover {
+            background: dt('button.outlined.warn.hover.background');
+            border-color: dt('button.outlined.warn.border.color');
+            color: dt('button.outlined.warn.color');
+        }
     }
 
     .p-button-outlined.p-button-warn:not(:disabled):active {
@@ -402,10 +428,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.help.color');
     }
 
-    .p-button-outlined.p-button-help:not(:disabled):hover {
-        background: dt('button.outlined.help.hover.background');
-        border-color: dt('button.outlined.help.border.color');
-        color: dt('button.outlined.help.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-help:not(:disabled):hover {
+            background: dt('button.outlined.help.hover.background');
+            border-color: dt('button.outlined.help.border.color');
+            color: dt('button.outlined.help.color');
+        }
     }
 
     .p-button-outlined.p-button-help:not(:disabled):active {
@@ -419,10 +447,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.danger.color');
     }
 
-    .p-button-outlined.p-button-danger:not(:disabled):hover {
-        background: dt('button.outlined.danger.hover.background');
-        border-color: dt('button.outlined.danger.border.color');
-        color: dt('button.outlined.danger.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-danger:not(:disabled):hover {
+            background: dt('button.outlined.danger.hover.background');
+            border-color: dt('button.outlined.danger.border.color');
+            color: dt('button.outlined.danger.color');
+        }
     }
 
     .p-button-outlined.p-button-danger:not(:disabled):active {
@@ -436,10 +466,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.contrast.color');
     }
 
-    .p-button-outlined.p-button-contrast:not(:disabled):hover {
-        background: dt('button.outlined.contrast.hover.background');
-        border-color: dt('button.outlined.contrast.border.color');
-        color: dt('button.outlined.contrast.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-contrast:not(:disabled):hover {
+            background: dt('button.outlined.contrast.hover.background');
+            border-color: dt('button.outlined.contrast.border.color');
+            color: dt('button.outlined.contrast.color');
+        }
     }
 
     .p-button-outlined.p-button-contrast:not(:disabled):active {
@@ -453,10 +485,12 @@ export const style = /*css*/ `
         color: dt('button.outlined.plain.color');
     }
 
-    .p-button-outlined.p-button-plain:not(:disabled):hover {
-        background: dt('button.outlined.plain.hover.background');
-        border-color: dt('button.outlined.plain.border.color');
-        color: dt('button.outlined.plain.color');
+    @media (hover: hover) {
+        .p-button-outlined.p-button-plain:not(:disabled):hover {
+            background: dt('button.outlined.plain.hover.background');
+            border-color: dt('button.outlined.plain.border.color');
+            color: dt('button.outlined.plain.color');
+        }
     }
 
     .p-button-outlined.p-button-plain:not(:disabled):active {
@@ -471,10 +505,12 @@ export const style = /*css*/ `
         color: dt('button.text.primary.color');
     }
 
-    .p-button-text:not(:disabled):hover {
-        background: dt('button.text.primary.hover.background');
-        border-color: transparent;
-        color: dt('button.text.primary.color');
+    @media (hover: hover) {
+        .p-button-text:not(:disabled):hover {
+            background: dt('button.text.primary.hover.background');
+            border-color: transparent;
+            color: dt('button.text.primary.color');
+        }
     }
 
     .p-button-text:not(:disabled):active {
@@ -489,10 +525,12 @@ export const style = /*css*/ `
         color: dt('button.text.secondary.color');
     }
 
-    .p-button-text.p-button-secondary:not(:disabled):hover {
-        background: dt('button.text.secondary.hover.background');
-        border-color: transparent;
-        color: dt('button.text.secondary.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-secondary:not(:disabled):hover {
+            background: dt('button.text.secondary.hover.background');
+            border-color: transparent;
+            color: dt('button.text.secondary.color');
+        }
     }
 
     .p-button-text.p-button-secondary:not(:disabled):active {
@@ -507,10 +545,12 @@ export const style = /*css*/ `
         color: dt('button.text.success.color');
     }
 
-    .p-button-text.p-button-success:not(:disabled):hover {
-        background: dt('button.text.success.hover.background');
-        border-color: transparent;
-        color: dt('button.text.success.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-success:not(:disabled):hover {
+            background: dt('button.text.success.hover.background');
+            border-color: transparent;
+            color: dt('button.text.success.color');
+        }
     }
 
     .p-button-text.p-button-success:not(:disabled):active {
@@ -525,10 +565,12 @@ export const style = /*css*/ `
         color: dt('button.text.info.color');
     }
 
-    .p-button-text.p-button-info:not(:disabled):hover {
-        background: dt('button.text.info.hover.background');
-        border-color: transparent;
-        color: dt('button.text.info.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-info:not(:disabled):hover {
+            background: dt('button.text.info.hover.background');
+            border-color: transparent;
+            color: dt('button.text.info.color');
+        }
     }
 
     .p-button-text.p-button-info:not(:disabled):active {
@@ -543,10 +585,12 @@ export const style = /*css*/ `
         color: dt('button.text.warn.color');
     }
 
-    .p-button-text.p-button-warn:not(:disabled):hover {
-        background: dt('button.text.warn.hover.background');
-        border-color: transparent;
-        color: dt('button.text.warn.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-warn:not(:disabled):hover {
+            background: dt('button.text.warn.hover.background');
+            border-color: transparent;
+            color: dt('button.text.warn.color');
+        }
     }
 
     .p-button-text.p-button-warn:not(:disabled):active {
@@ -561,10 +605,12 @@ export const style = /*css*/ `
         color: dt('button.text.help.color');
     }
 
-    .p-button-text.p-button-help:not(:disabled):hover {
-        background: dt('button.text.help.hover.background');
-        border-color: transparent;
-        color: dt('button.text.help.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-help:not(:disabled):hover {
+            background: dt('button.text.help.hover.background');
+            border-color: transparent;
+            color: dt('button.text.help.color');
+        }
     }
 
     .p-button-text.p-button-help:not(:disabled):active {
@@ -579,10 +625,12 @@ export const style = /*css*/ `
         color: dt('button.text.danger.color');
     }
 
-    .p-button-text.p-button-danger:not(:disabled):hover {
-        background: dt('button.text.danger.hover.background');
-        border-color: transparent;
-        color: dt('button.text.danger.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-danger:not(:disabled):hover {
+            background: dt('button.text.danger.hover.background');
+            border-color: transparent;
+            color: dt('button.text.danger.color');
+        }
     }
 
     .p-button-text.p-button-danger:not(:disabled):active {
@@ -597,10 +645,12 @@ export const style = /*css*/ `
         color: dt('button.text.contrast.color');
     }
 
-    .p-button-text.p-button-contrast:not(:disabled):hover {
-        background: dt('button.text.contrast.hover.background');
-        border-color: transparent;
-        color: dt('button.text.contrast.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-contrast:not(:disabled):hover {
+            background: dt('button.text.contrast.hover.background');
+            border-color: transparent;
+            color: dt('button.text.contrast.color');
+        }
     }
 
     .p-button-text.p-button-contrast:not(:disabled):active {
@@ -615,10 +665,12 @@ export const style = /*css*/ `
         color: dt('button.text.plain.color');
     }
 
-    .p-button-text.p-button-plain:not(:disabled):hover {
-        background: dt('button.text.plain.hover.background');
-        border-color: transparent;
-        color: dt('button.text.plain.color');
+    @media (hover: hover) {
+        .p-button-text.p-button-plain:not(:disabled):hover {
+            background: dt('button.text.plain.hover.background');
+            border-color: transparent;
+            color: dt('button.text.plain.color');
+        }
     }
 
     .p-button-text.p-button-plain:not(:disabled):active {
@@ -633,14 +685,16 @@ export const style = /*css*/ `
         color: dt('button.link.color');
     }
 
-    .p-button-link:not(:disabled):hover {
-        background: transparent;
-        border-color: transparent;
-        color: dt('button.link.hover.color');
-    }
+    @media (hover: hover) {
+        .p-button-link:not(:disabled):hover {
+            background: transparent;
+            border-color: transparent;
+            color: dt('button.link.hover.color');
+        }
 
-    .p-button-link:not(:disabled):hover .p-button-label {
-        text-decoration: underline;
+        .p-button-link:not(:disabled):hover .p-button-label {
+            text-decoration: underline;
+        }
     }
 
     .p-button-link:not(:disabled):active {
